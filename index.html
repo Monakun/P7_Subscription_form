@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <article class="signup-card">
+      <div class="signup-card__content">
+        <img src="assets/images/Icon.png" alt="" class="signup-card__icon" />
+        <h1 class="signup-card__title">Stay updated!</h1>
+        <p class="signup-card__subtitle">
+          Subscribe to our newsletter and be the first to know about new courses, tips and updates.
+        </p>
+
+        <form id="subscribeForm" novalidate>
+          <label class="field">
+            <div class="field__label-row">
+              <span class="field__label">Email address</span>
+              <span class="field__error" id="emailError"></span>
+            </div>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="field__input"
+              placeholder="email@example.com"
+              required
+            />
+          </label>
+
+          <button type="submit" class="btn-primary">
+            Subscribe to monthly newsletter
+          </button>
+        </form>
+      </div>
+
+      <div class="signup-card__image"></div>
+    </article>
+
+    <!-- Success dialog -->
+    <dialog id="successDialog" class="success-dialog">
+      <div class="success-dialog__inner">
+        <img src="assets/images/Icon.png" alt="" class="success-dialog__icon" />
+        <h2 class="success-dialog__title">Thanks for subscribing!</h2>
+        <p class="success-dialog__text">
+          A confirmation email has been sent to
+          <strong id="subscribedEmail"></strong>.
+          Please open it and click the button inside to confirm your subscription.
+        </p>
+        <button type="button" class="btn-primary" id="dismissButton">
+          Dismiss message
+        </button>
+      </div>
+    </dialog>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
